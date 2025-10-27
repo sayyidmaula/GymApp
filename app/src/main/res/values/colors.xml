@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <!-- Warna dasar -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Warna tema utama GymApp -->
+    <color name="app_primary">#F4F4F4</color> <!-- abu terang untuk background utama -->
+    <color name="app_secondary">#2E2E2E</color> <!-- abu gelap untuk elemen utama -->
+    <color name="app_accent">#D72638</color> <!-- merah energik untuk tombol dan highlight -->
+    <color name="app_strong">#7B1E1E</color> <!-- merah tua untuk elemen penting dan teks kuat -->
+
+    <!-- Warna tambahan -->
+    <color name="app_button">#C62828</color> <!-- tombol utama -->
+    <color name="app_button_text">#FFFFFFFF</color> <!-- teks putih untuk tombol -->
+    <color name="app_header_background">#E0E0E0</color> <!-- abu muda untuk header -->
+    <color name="app_text_primary">#212121</color> <!-- teks utama -->
+    <color name="app_text_secondary">#616161</color> <!-- teks sekunder -->
+
+</resources>
